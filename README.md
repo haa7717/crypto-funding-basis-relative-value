@@ -1,5 +1,8 @@
 # Crypto Perpetual Funding & Spot–Perpetual Basis Relative-Value Research
 
+> **Latest report (Dec 2026):** [PDF, Korean](reports/Crypto_Funding_Basis_Report_KR_202612.pdf)  
+> The code and results below are unchanged. The report adds further analysis of the same results.
+
 A cross-asset quantitative research project on crypto perpetual funding carry, spot–perpetual basis, execution costs, market neutrality, regime dependence, and implementation risk.
 
 The project studies a market-neutral relative-value strategy:
